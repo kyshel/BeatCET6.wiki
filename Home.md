@@ -2,7 +2,7 @@
 Welcome to the BeatCET6 wiki!
 
 ## Catalog
-- Function Detail
+- [Detail](https://github.com/kyshel/BeatCET6/wiki/Detail)
 
 ## Troubleshoot
 - If result doesn't satisfy you, try to change the value of threshold
