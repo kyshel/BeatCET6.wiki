@@ -29,7 +29,7 @@ for point in points_mark:
 2. never connect two line
 
 # photo require
-1. the high resolution, the better, but it extend the run time
+1. the high resolution, the better, but it will extend the run time
 2. suggest natural light is recommend, cause quality is high and color is evenly distributed
 
 
